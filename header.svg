@@ -1,61 +1,56 @@
 
 <svg xmlns="http://www.w3.org/2000/svg"
-     width="1200" height="300"
-     viewBox="0 0 1200 300"
-     role="img">
+     width="1200" height="280"
+     viewBox="0 0 1200 280">
 
   <rect x="1" y="1"
-        width="1198" height="298"
-        rx="18"
+        width="1198" height="278"
+        rx="12"
         fill="#ffffff"
         stroke="#d1d9e0"
         stroke-width="2"/>
 
-  <text x="64" y="64"
-        fill="#656d76"
-        font-family="Arial, sans-serif"
-        font-size="16"
-        font-weight="600"
-        letter-spacing="3">
-    PERSONAL DEVELOPER PROFILE
-  </text>
-
-  <text x="60" y="164"
-        fill="#1f2328"
-        font-family="Arial, sans-serif"
-        font-size="76"
-        font-weight="700"
-        letter-spacing="-3">
-    Hey, I'm Leon.
-  </text>
-
-  <text x="64" y="211"
-        fill="#656d76"
-        font-family="Arial, sans-serif"
-        font-size="25">
-    Developer · Systems enthusiast · Builder
-  </text>
-
-  <line x1="64" y1="247"
-        x2="1136" y2="247"
-        stroke="#d1d9e0"
-        stroke-width="2"/>
-
-  <text x="64" y="276"
-        fill="#656d76"
+  <text x="52" y="65"
         font-family="Arial, sans-serif"
         font-size="13"
-        font-weight="600"
-        letter-spacing="2">
-    LEONSBWASTAKEN
+        fill="#656d76">
+    leonsbwastaken
   </text>
 
-  <text x="1136" y="276"
-        text-anchor="end"
-        fill="#656d76"
+  <text x="48" y="139"
         font-family="Arial, sans-serif"
-        font-size="13">
-    BUILDING THINGS, LEARNING AS I GO
+        font-size="56"
+        font-weight="700"
+        letter-spacing="-2"
+        fill="#1f2328">
+    Hi, i'm leonsbwastaken
+  </text>
+
+  <text x="52" y="177"
+        font-family="Arial, sans-serif"
+        font-size="18"
+        fill="#656d76">
+    Developer interested in systems, software and operating systems.
+  </text>
+
+  <line x1="52" y1="207"
+        x2="1148" y2="207"
+        stroke="#d1d9e0"/>
+
+  <text x="52" y="243"
+        font-family="Georgia, serif"
+        font-size="17"
+        font-style="italic"
+        fill="#1f2328">
+    "I don't care. I literally don't care"
+  </text>
+
+  <text x="1148" y="243"
+        text-anchor="end"
+        font-family="Arial, sans-serif"
+        font-size="13"
+        fill="#656d76">
+    — Hikaru Nakamura
   </text>
 
 </svg>
